@@ -75,7 +75,7 @@ Minha rotina gira em torno de projetos de P&D — desde programação de baixo n
       <p>
         <strong>Contexto:</strong> desenvolvido como Projeto Integrador no Técnico em Informática (IFES — Cachoeiro de Itapemirim).
       </p>
-      <img src="https://img.shields.io/badge/🌐_Público-10B981?style=flat"/>
+      <!-- <img src="https://img.shields.io/badge/🌐_Público-10B981?style=flat"/> -->
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white"/>
